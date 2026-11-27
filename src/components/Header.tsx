@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Menu, X, Mail } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const navItems = [
   { id: 'about', label: 'About Us' },
@@ -48,16 +48,6 @@ const Header = () => {
                 {item.label}
               </button>
             ))}
-            <a
-              href="https://www.namecheap.com/myaccount/login/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center space-x-2 font-medium text-navy-700 transition-colors duration-200 hover:text-brand-600"
-              title="Employee Email Login"
-            >
-              <Mail className="h-4 w-4" />
-              <span>Login</span>
-            </a>
             <Link to="/request-service" className="btn-primary !py-2.5">
               Get Started
             </Link>
@@ -86,16 +76,6 @@ const Header = () => {
                   {item.label}
                 </button>
               ))}
-              <a
-                href="https://www.namecheap.com/myaccount/login/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center space-x-2 font-medium text-navy-700 transition-colors duration-200 hover:text-brand-600"
-                title="Employee Email Login"
-              >
-                <Mail className="h-4 w-4" />
-                <span>Login</span>
-              </a>
               <Link to="/request-service" onClick={() => setIsMenuOpen(false)} className="btn-primary">
                 Get Started
               </Link>

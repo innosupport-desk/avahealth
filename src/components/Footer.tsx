@@ -85,17 +85,6 @@ const Footer = () => {
                 <span>Lagos, Nigeria</span>
               </li>
             </ul>
-            <div className="mt-8 border-t border-white/10 pt-6">
-              <a
-                href="https://www.namecheap.com/myaccount/login/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 font-semibold text-white transition-colors duration-200 hover:bg-brand-500"
-              >
-                <Mail className="h-5 w-5" />
-                <span>Staff Login</span>
-              </a>
-            </div>
           </div>
         </div>
       </div>
